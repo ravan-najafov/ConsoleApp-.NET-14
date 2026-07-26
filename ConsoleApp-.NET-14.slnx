@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="questions.json" />
+  </Folder>
+  <Project Path="../ConsoleApp-.NET-14-User/ConsoleApp-.NET-14-User.csproj" />
+  <Project Path="ConsoleApp-.NET-14-Admin.csproj" />
+</Solution>

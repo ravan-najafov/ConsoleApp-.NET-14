@@ -1,0 +1,1120 @@
+[
+  {
+    "text": "In which year did World War II end?",
+    "options": [
+      "1943",
+      "1944",
+      "1945",
+      "1946"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams",
+      "Benjamin Franklin"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which empire built the Colosseum?",
+    "options": [
+      "Greek Empire",
+      "Roman Empire",
+      "Ottoman Empire",
+      "Persian Empire"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which of these events happened in the 20th century?",
+    "options": [
+      "Moon landing",
+      "Fall of the Berlin Wall",
+      "French Revolution",
+      "World War I"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who wrote the Communist Manifesto?",
+    "options": [
+      "Vladimir Lenin",
+      "Karl Marx",
+      "Joseph Stalin",
+      "Leon Trotsky"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which countries were part of the Allied Powers in WWII?",
+    "options": [
+      "USA",
+      "Germany",
+      "United Kingdom",
+      "Italy"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "History"
+  },
+  {
+    "text": "The Great Wall was built primarily in which country?",
+    "options": [
+      "Japan",
+      "China",
+      "Mongolia",
+      "Korea"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who was known as the \u0027Iron Lady\u0027?",
+    "options": [
+      "Angela Merkel",
+      "Margaret Thatcher",
+      "Indira Gandhi",
+      "Golda Meir"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which civilizations built pyramids?",
+    "options": [
+      "Egyptians",
+      "Mayans",
+      "Vikings",
+      "Aztecs"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "History"
+  },
+  {
+    "text": "In what year did the Berlin Wall fall?",
+    "options": [
+      "1987",
+      "1988",
+      "1989",
+      "1991"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who was the leader of the Soviet Union during WWII?",
+    "options": [
+      "Lenin",
+      "Stalin",
+      "Khrushchev",
+      "Brezhnev"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "The French Revolution began in which year?",
+    "options": [
+      "1789",
+      "1799",
+      "1776",
+      "1804"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which of these were ancient wonders of the world?",
+    "options": [
+      "Great Pyramid of Giza",
+      "Eiffel Tower",
+      "Hanging Gardens of Babylon",
+      "Colossus of Rhodes"
+    ],
+    "correctAnswers": [
+      0,
+      2,
+      3
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who discovered America in 1492?",
+    "options": [
+      "Vasco da Gama",
+      "Christopher Columbus",
+      "Ferdinand Magellan",
+      "James Cook"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which country was ruled by the Tsars?",
+    "options": [
+      "Poland",
+      "Russia",
+      "Ukraine",
+      "Belarus"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "World War I started in which year?",
+    "options": [
+      "1912",
+      "1914",
+      "1916",
+      "1918"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which empires existed in the 19th century?",
+    "options": [
+      "Ottoman Empire",
+      "British Empire",
+      "Austro-Hungarian Empire",
+      "Byzantine Empire"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Who was assassinated in Sarajevo in 1914?",
+    "options": [
+      "Kaiser Wilhelm II",
+      "Archduke Franz Ferdinand",
+      "Tsar Nicholas II",
+      "King George V"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "The Cold War was primarily between which two countries?",
+    "options": [
+      "USA and USSR",
+      "USA and China",
+      "UK and Germany",
+      "France and Russia"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "History"
+  },
+  {
+    "text": "Which of these are considered ancient civilizations?",
+    "options": [
+      "Mesopotamia",
+      "Ancient Egypt",
+      "Silicon Valley",
+      "Indus Valley"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "History"
+  },
+  {
+    "text": "What is the powerhouse of the cell?",
+    "options": [
+      "Nucleus",
+      "Mitochondria",
+      "Ribosome",
+      "Golgi apparatus"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which organ pumps blood through the body?",
+    "options": [
+      "Liver",
+      "Lungs",
+      "Heart",
+      "Kidney"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are types of blood cells?",
+    "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Neurons"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "DNA stands for?",
+    "options": [
+      "Deoxyribonucleic acid",
+      "Dinitrogen acid",
+      "Diribonucleic acid",
+      "Dioxide nucleic acid"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What gas do plants absorb from the atmosphere for photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are vertebrates?",
+    "options": [
+      "Fish",
+      "Insects",
+      "Birds",
+      "Jellyfish"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What is the basic unit of life?",
+    "options": [
+      "Atom",
+      "Cell",
+      "Molecule",
+      "Tissue"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which part of the plant conducts photosynthesis?",
+    "options": [
+      "Root",
+      "Stem",
+      "Leaf",
+      "Flower"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these organs are part of the digestive system?",
+    "options": [
+      "Stomach",
+      "Heart",
+      "Small intestine",
+      "Liver"
+    ],
+    "correctAnswers": [
+      0,
+      2,
+      3
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What is the process by which plants make food called?",
+    "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Digestion",
+      "Fermentation"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which blood type is known as the universal donor?",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "O negative"
+    ],
+    "correctAnswers": [
+      3
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are mammals?",
+    "options": [
+      "Dolphin",
+      "Shark",
+      "Bat",
+      "Snake"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What is the largest organ in the human body?",
+    "options": [
+      "Liver",
+      "Heart",
+      "Skin",
+      "Brain"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which molecule carries genetic information?",
+    "options": [
+      "RNA",
+      "DNA",
+      "ATP",
+      "Protein"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are functions of the kidney?",
+    "options": [
+      "Filtering blood",
+      "Producing urine",
+      "Pumping blood",
+      "Regulating fluid balance"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What do we call organisms that produce their own food?",
+    "options": [
+      "Consumers",
+      "Producers",
+      "Decomposers",
+      "Predators"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are types of muscles in the human body?",
+    "options": [
+      "Skeletal",
+      "Cardiac",
+      "Smooth",
+      "Elastic"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What is the study of heredity called?",
+    "options": [
+      "Genetics",
+      "Ecology",
+      "Anatomy",
+      "Physiology"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which gland regulates metabolism?",
+    "options": [
+      "Pituitary gland",
+      "Thyroid gland",
+      "Adrenal gland",
+      "Pancreas"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "Which of these are stages of the human life cycle?",
+    "options": [
+      "Infancy",
+      "Adolescence",
+      "Photosynthesis",
+      "Adulthood"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Biology"
+  },
+  {
+    "text": "What is the capital of France?",
+    "options": [
+      "Paris",
+      "London",
+      "Berlin",
+      "Madrid"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these countries are located in Europe?",
+    "options": [
+      "France",
+      "Egypt",
+      "Germany",
+      "Brazil"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the longest river in the world?",
+    "options": [
+      "Amazon River",
+      "Nile River",
+      "Yangtze River",
+      "Mississippi River"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which continent is the Sahara Desert located on?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Australia",
+      "South America"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these are oceans?",
+    "options": [
+      "Pacific",
+      "Atlantic",
+      "Caspian",
+      "Indian"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the smallest country in the world?",
+    "options": [
+      "Monaco",
+      "Vatican City",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which mountain is the tallest in the world?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Kilimanjaro",
+      "Denali"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these countries border Azerbaijan?",
+    "options": [
+      "Georgia",
+      "Russia",
+      "France",
+      "Iran"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Seoul",
+      "Beijing",
+      "Tokyo",
+      "Bangkok"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which desert is the largest in the world?",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Antarctic",
+      "Kalahari"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these are landlocked countries?",
+    "options": [
+      "Switzerland",
+      "Portugal",
+      "Austria",
+      "Mongolia"
+    ],
+    "correctAnswers": [
+      0,
+      2,
+      3
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Azerbaijan?",
+    "options": [
+      "Ganja",
+      "Baku",
+      "Sumgait",
+      "Shaki"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which sea does Baku border?",
+    "options": [
+      "Black Sea",
+      "Caspian Sea",
+      "Red Sea",
+      "Mediterranean Sea"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these are located in South America?",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Nigeria",
+      "Peru"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the largest country by area?",
+    "options": [
+      "Canada",
+      "China",
+      "Russia",
+      "USA"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which continent has the most countries?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "South America"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these cities are capital cities?",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Ankara",
+      "Istanbul"
+    ],
+    "correctAnswers": [
+      1,
+      2
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the longest mountain range in the world?",
+    "options": [
+      "Andes",
+      "Rocky Mountains",
+      "Himalayas",
+      "Alps"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these countries are in Southeast Asia?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "India",
+      "Indonesia"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What is the largest island in the world?",
+    "options": [
+      "Madagascar",
+      "Greenland",
+      "Borneo",
+      "New Guinea"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Geography"
+  },
+  {
+    "text": "What does CPU stand for?",
+    "options": [
+      "Central Process Unit",
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Processor Unifier"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are programming languages?",
+    "options": [
+      "Python",
+      "HTML",
+      "Java",
+      "Photoshop"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What does RAM stand for?",
+    "options": [
+      "Random Access Memory",
+      "Read Access Memory",
+      "Random Active Memory",
+      "Ready Access Module"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are types of loops in C#?",
+    "options": [
+      "for",
+      "while",
+      "do-while",
+      "loopif"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What does HTML stand for?",
+    "options": [
+      "Hyper Trainer Marking Language",
+      "HyperText Markup Language",
+      "Hyper Text Modern Language",
+      "High Text Markup Language"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are object-oriented programming languages?",
+    "options": [
+      "C#",
+      "Java",
+      "SQL",
+      "C\u002B\u002B"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What is the binary equivalent of the decimal number 2?",
+    "options": [
+      "01",
+      "10",
+      "11",
+      "00"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are relational databases?",
+    "options": [
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Simple Query Language",
+      "Structured Question Language",
+      "Sequential Query Language"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which company developed the C# language?",
+    "options": [
+      "Google",
+      "Microsoft",
+      "Apple",
+      "Oracle"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are valid C# data types?",
+    "options": [
+      "int",
+      "string",
+      "float",
+      "text"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What is the file extension for a C# source file?",
+    "options": [
+      ".java",
+      ".cs",
+      ".py",
+      ".cpp"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are version control systems?",
+    "options": [
+      "Git",
+      "SVN",
+      "Excel",
+      "Mercurial"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What does IDE stand for?",
+    "options": [
+      "Integrated Development Environment",
+      "Internal Data Editor",
+      "Integrated Design Engine",
+      "Interface Development Engine"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are cloud service providers?",
+    "options": [
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Photoshop"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What is the main purpose of an operating system?",
+    "options": [
+      "Manage hardware and software resources",
+      "Edit photos",
+      "Compile code only",
+      "Browse the internet"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are NoSQL databases?",
+    "options": [
+      "MongoDB",
+      "Cassandra",
+      "MySQL",
+      "Redis"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What is the purpose of a compiler?",
+    "options": [
+      "Convert source code into executable code",
+      "Run the program in real time only",
+      "Design user interfaces",
+      "Manage databases"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "Which of these are common data structures?",
+    "options": [
+      "Array",
+      "List",
+      "Stack",
+      "Font"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "What does API stand for?",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Programming Instruction",
+      "Application Process Integration",
+      "Automated Program Interface"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Computer Science"
+  },
+  {
+    "text": "when ww1 starts?",
+    "options": [
+      "1915",
+      "1914",
+      "1913",
+      "1912"
+    ],
+    "correctAnswers": [
+      1
+    ],
+    "category": "History"
+  },
+  {
+    "text": "myau",
+    "options": [
+      "cat",
+      "doq",
+      "bird",
+      "car"
+    ],
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "category": "Animal"
+  }
+]

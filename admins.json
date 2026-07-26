@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Revan",
+    "Surname": "Necefov",
+    "Login": "admin",
+    "Password": "admin123"
+  },
+  {
+    "Name": "Aysel",
+    "Surname": "Ismayilova",
+    "Login": "admin2",
+    "Password": "passwordadmin"
+  },
+  {
+    "Name": "Rashad",
+    "Surname": "Bagiyev",
+    "Login": "admin3",
+    "Password": "admin2026"
+  },
+  {
+    "Name": "Tom",
+    "Surname": "Tomovic",
+    "Login": "ladmin4",
+    "Password": "passwordTom"
+  },
+  {
+    "Name": "Jerry",
+    "Surname": "Dasdemirov",
+    "Login": "admin5",
+    "Password": "password789"
+  }
+]
